@@ -4,13 +4,11 @@
 
 I'm an electrical engineer who has been programming for 25 years. I started with GW-BASIC and work with .NET today. I take software projects from the business side to the technical side: understanding the need, planning the work, and building the result.
 
-| | |
-|---|---|
-| **Business to delivery** | Software project management, from business needs to a working product |
-| **Backend** | .NET, C# |
-| **Database** | SQL Server |
-| **Frontend** | User interfaces for the systems I build |
-| **Now** | Open-source tools for people who work with AI models |
+- **Project management:** from business needs to a working product
+- **Backend:** .NET and C#
+- **Database:** SQL Server, my main specialty
+- **Frontend:** the user interface of the systems I build
+- **Now:** open-source tools for people who work with AI models
 
 ## Model Manager for OpenCode Desktop
 
@@ -20,7 +18,7 @@ I'm an electrical engineer who has been programming for 25 years. I started with
 
 A free, open-source plugin for people with many AI models and providers.
 
-[![Smart model groups in Model Manager for OpenCode](https://raw.githubusercontent.com/sharpboy2000/opencode-model-manager/main/docs/groups.jpg)](https://github.com/sharpboy2000/opencode-model-manager)
+<a href="https://github.com/sharpboy2000/opencode-model-manager"><img src="https://raw.githubusercontent.com/sharpboy2000/opencode-model-manager/main/docs/groups.jpg" width="520" alt="Smart model groups in Model Manager for OpenCode"></a>
 
 - See which models really work, how fast they answer, and why the others fail
 - Group models, so the next one answers when one fails
